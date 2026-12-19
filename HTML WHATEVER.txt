@@ -1,0 +1,31 @@
+HTML WHATEVER
+
+< > aan brackets here... pinne
+to begin:
+
+<!DOCTYPE html>
+<html lang="en">
+
+														
+<head> </head>
+	<title>blah blah blah(no quotes)</title>
+
+<body> </body>
+</html>
+
+to include the style sheet... inside <head>
+	<link rel="stylesheet" href="style.css">
+
+extra content:
+
+<table>
+<a>-for including links,
+<p>-paragraph,
+
+3 ways to add a CSS file
+1. inline- inside a html tag( like <h1>)
+2.inner(inside the <style> inside <head> )
+3. from a separate file( <link rel="stylesheet" href="style.css"> )
+
+comments in html file
+<!-- <link rel="stylesheet" href="style.css"> -->     <-- dvnjfvhvisdvidfv -->
